@@ -15,6 +15,8 @@ When asking, say in plain words: what it is, roughly how much it costs
 (per day / per month if it repeats), and how to stop it.
 No permission = do not do it. Permission for one thing does not cover the next.
 
-## Rule #2 — No notifications
+## Rule #2 — No NEW notifications
 
-The PO does not want phone notifications. Do not add or send them.
+Do not add new notifications or alerts without asking the PO.
+The existing daily backlog report (`daily-pending-queue-check`) is WANTED:
+it must stay on and work properly. Never switch it off.
